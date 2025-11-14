@@ -1,0 +1,7 @@
+{
+  "$origin": "metatrackpro.is-a.dev",
+  "$ttl": 3600,
+  "txt": [
+    "owner=Nixypie"
+  ]
+}
